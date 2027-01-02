@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
 .hello{
   
@@ -7,4 +8,8 @@
 .name{
   font-family:'Fredoka', sans-serif;
   color:#A65B63;
+}
+
+body {
+  background-color: #F7EDE7;
 }
